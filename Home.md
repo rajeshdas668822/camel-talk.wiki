@@ -46,6 +46,6 @@ Please use mvn jetty:run to build the application and deploy the web in Jetty se
 You can get the home page http://localhost:9090/loan-broker.html to get the home page.
 
 
-[c:/Users/rdas/Desktop/loanbroker.png](loan-broker)
+[images/loanbroker.png](loan-broker)
 
 
